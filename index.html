@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#176b55">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%228%22 fill=%22%23176b55%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 fill=%22white%22>安</text></svg>">
+  <title>安心打字</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-button" id="homeButton" aria-label="返回首页" title="返回首页">⌂</button>
+    <div class="brand">
+      <strong>安心打字</strong>
+      <span>长辈打字练习</span>
+    </div>
+    <button class="icon-button" id="soundButton" aria-label="朗读题目" title="朗读题目">🔊</button>
+  </header>
+
+  <main id="app" class="app" aria-live="polite"></main>
+
+  <template id="homeTemplate">
+    <section class="welcome">
+      <p class="eyebrow">一步一步来</p>
+      <h1>今天想练哪种键盘？</h1>
+      <p class="lead">选一种开始。练习不限时间，准备好后再参加测试。</p>
+      <div class="mode-grid">
+        <button class="mode-card" data-mode="nine">
+          <span class="mode-icon">9</span>
+          <span><strong>九键打字</strong><small>适合手机拼音九键</small></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="mode-card" data-mode="full">
+          <span class="mode-icon keyboard-icon">26</span>
+          <span><strong>二十六键打字</strong><small>适合电脑和手机全键盘</small></span>
+          <span class="arrow">›</span>
+        </button>
+      </div>
+      <div class="saved-summary" id="savedSummary"></div>
+    </section>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

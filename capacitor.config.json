@@ -1,0 +1,8 @@
+{
+  "appId": "com.anxin.typing",
+  "appName": "安心打字",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

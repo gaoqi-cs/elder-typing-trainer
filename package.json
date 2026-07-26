@@ -1,0 +1,20 @@
+{
+  "name": "elder-typing-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "面向长辈的九键与二十六键打字练习应用",
+  "scripts": {
+    "serve": "http-server . -p 43127 -a 127.0.0.1 -c-1",
+    "web:prepare": "node scripts/prepare-web.mjs",
+    "android:sync": "npm run web:prepare && cap sync android",
+    "android:apk": "powershell -ExecutionPolicy Bypass -File native-android/build-apk.ps1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.4.2",
+    "@capacitor/core": "^8.4.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.4.2",
+    "http-server": "^14.1.1"
+  }
+}

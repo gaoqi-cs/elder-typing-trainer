@@ -1,0 +1,10 @@
+node_modules/
+www/
+.android-sdk/
+.gradle-home/
+.playwright-cli/
+android/.gradle/
+android/app/build/
+android/build/
+native-android/build/
+*.apk
